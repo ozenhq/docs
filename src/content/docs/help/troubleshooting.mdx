@@ -9,7 +9,7 @@ When something's wrong, a warning appears at the top of the panel. Find it below
 
 ## “Recording blocked”
 
-ozen doesn't have permission to hear your meeting apps.
+This one is Mac only. ozen doesn't have permission to hear your meeting apps.
 
 1. Open **System Settings › Privacy & Security › Screen & System Audio Recording**.
 2. Turn on **Ozen**.
@@ -17,14 +17,30 @@ ozen doesn't have permission to hear your meeting apps.
 
 If people in the room aren't showing up, do the same under **Microphone**.
 
+## “Recording problem”
+
+This one is Windows only.
+
+- **Microphone access is off:** open **Settings › Privacy & security › Microphone** and turn on **Let desktop apps
+  access your microphone**.
+- **Your microphone could not be recorded:** check the input in **Settings › System › Sound**.
+- **The call audio** or **the computer audio could not be recorded:** press **Pause**, then **Resume**.
+
+## “Call and computer audio are not separated on this Windows version”
+
+This one is Windows only, on versions older than Windows 10 version 2004. While one of the apps in
+[Two modes](/guides/recording/#two-modes) is open, videos and music are also written down as the call. Update Windows to
+fix it.
+
 ## “Recording on hold: the screen is asleep or locked”
 
-macOS pauses ozen's listening while your screen sleeps or is locked. It picks up again when you wake your Mac.
+This one is Mac only. macOS pauses ozen's listening while your screen sleeps or is locked. It picks up again
+when you wake your Mac.
 
 ## “Microphone is silent”
 
-The microphone your Mac is using isn't picking up sound. Open **System Settings › Sound › Input** and choose
-another one.
+The microphone your computer is using isn't picking up sound. Choose another one in **System Settings › Sound › Input**
+on a Mac, or in **Settings › System › Sound** on Windows.
 
 If the warning says ozen is **using** one microphone **because** another is silent, ozen already switched to one
 that works. You only need to act if you prefer a different one.
@@ -34,12 +50,14 @@ that works. You only need to act if you prefer a different one.
 - **Stopped:** the part of ozen that writes things down crashed. It restarts by itself and nothing you said is
   lost.
 - **Catching up:** it's running behind, which is normal in your first meeting while speech models download.
-  Lines arrive late, but they all arrive.
+  Lines arrive late, but they all arrive. On Windows, if it keeps catching up,
+  [use the Fast model](/start/install/#windows).
 
 ## Nothing from the call shows up
 
-- Is the call in Zoom, Chrome, Teams, Slack, FaceTime or Discord? Calls in other apps, like Safari, aren't written
-  down.
+- Is the call in Zoom, Chrome, Teams, Slack, Discord, FaceTime (Mac) or Edge (Windows)? Calls in other apps, like
+  Safari or Firefox, aren't written down, except on [older Windows
+  versions](/guides/recording/#what-ozen-hears) while one of these apps is open.
 - In **Meetings** mode, ozen waits until the meeting app turns on your microphone. Press **Start** to record right
   away.
 
@@ -54,10 +72,11 @@ Click its name and choose **Ignore this voice**.
 
 ## Permissions disappeared after an update
 
-Update the way [Updating](/start/install/#updating) describes, which keeps permissions. Copying the app by hand
-doesn't.
+This one is Mac only. Update the way [Updating](/start/install/#updating) describes, which keeps permissions.
+Copying the app by hand doesn't.
 
 <Aside title="Still stuck?">
 Open an issue at [github.com/ozenhq/docs](https://github.com/ozenhq/docs/issues) with what the panel says. If
-you're comfortable in Terminal, include the output of `~/ozen/target/release/ozen health`.
+you're comfortable with a terminal, include the output of `~/ozen/target/release/ozen health` on a Mac, or
+`& "$HOME\ozen\target\release\ozen.exe" health` in PowerShell on Windows.
 </Aside>

@@ -1,27 +1,27 @@
 ---
 // "Where does my data go?" Click an item to see where it lives and why.
 const items = [
-	{ id: 'audio', label: 'Meeting audio', where: 'mac', why: 'Transcribed on your Mac, then deleted. The last 20 short clips are kept for testing; you can turn that off.' },
+	{ id: 'audio', label: 'Meeting audio', where: 'mac', why: 'Transcribed on your computer, then deleted. Some short clips stay on your computer for a while: the latest ones, and for 7 days the lines ozen isn\'t sure who said. If you set your own speech server, the audio goes to it.' },
 	{ id: 'transcript', label: 'Transcripts', where: 'mac', why: 'Saved in your ozen folder. Nothing uploads them.' },
-	{ id: 'fixes', label: 'Your text fixes', where: 'mac', why: 'Stay on your Mac, with the audio of each fixed line, for improving the transcriber.' },
-	{ id: 'places', label: 'Home & work locations', where: 'mac', why: 'Saved only on this Mac. Your location is never sent anywhere.' },
-	{ id: 'ignored', label: 'Ignored voices', where: 'mac', why: 'Kept on this Mac only.' },
-	{ id: 'voices', label: 'Names & voiceprints', where: 'mac', why: 'Saved on your Mac, so ozen recognizes the same people next meeting.' },
-	{ id: 'ai', label: 'Meetings you give to AI', where: 'out', why: 'When you press Ask AI or Open, the AI assistant reads those transcripts, and a cloud assistant like Claude sends them to its provider.' },
-	{ id: 'map', label: 'Map tiles', where: 'out', why: 'Only while the Places map is open, OpenStreetMap is asked for the map of that area. Not your location itself.' },
+	{ id: 'fixes', label: 'Your text fixes', where: 'mac', why: 'Stay on your computer, with the audio of each fixed line, for improving the transcriber.' },
+	{ id: 'places', label: 'Home & work locations', where: 'mac', why: 'Mac only. Saved only on this Mac. Your location is never sent anywhere.' },
+	{ id: 'ignored', label: 'Ignored voices', where: 'mac', why: 'Kept on this computer only.' },
+	{ id: 'voices', label: 'Names & voiceprints', where: 'mac', why: 'Saved on your computer, so ozen recognizes the same people next meeting.' },
+	{ id: 'ai', label: 'Meetings you give to AI', where: 'out', why: 'When you press Ask AI or Open, the AI reads those transcripts. An AI app that you connect can read all your meetings. A cloud assistant like Claude sends what it reads to its provider.' },
+	{ id: 'map', label: 'Map tiles', where: 'out', why: 'Mac only. While the Places map is open, OpenStreetMap is asked for the map of that area. Not your location itself.' },
 ];
 ---
 
 <div class="demo privacy not-content" data-privacy>
 	<div class="zones">
 		<section class="zone mac">
-			<h4>🔒 Stays on your Mac</h4>
+			<h4>🔒 Stays on your computer</h4>
 			<div class="chips">
 				{items.filter((i) => i.where === 'mac').map((i) => <button data-why={i.why}>{i.label}</button>)}
 			</div>
 		</section>
 		<section class="zone out">
-			<h4>↗ Leaves your Mac, only as described</h4>
+			<h4>↗ Leaves your computer, only as described</h4>
 			<div class="chips">
 				{items.filter((i) => i.where === 'out').map((i) => <button data-why={i.why}>{i.label}</button>)}
 			</div>

@@ -21,7 +21,7 @@ Everything ozen keeps is in your ozen folder, `~/ozen`, on your Mac.
 | `voices/` | Names, voiceprints and accuracy history. Its own local git repository; keep it one | No |
 | `context/` | Folders written for AI agents | No |
 | `chunks/` | Audio waiting to be transcribed; deleted once transcribed | No |
-| `recent/` | The last 20 transcribed chunks, for `eval.py`. Set `OZEN_KEEP_AUDIO=0` to keep none | No |
+| `recent/` | The last 60 transcribed chunks, for `eval.py`. Set `OZEN_KEEP_AUDIO=0` to keep none | No |
 | `screen.png`, `screen-small.png` | Last `ozen look` screenshot | No |
 | `start.log` | Logs from the recorder and transcriber | No |
 

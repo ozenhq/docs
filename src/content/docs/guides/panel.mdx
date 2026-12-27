@@ -1,22 +1,41 @@
 ---
-title: The menu bar panel
-description: Everything you can see and do from ozen's ear icon.
+title: The panel
+description: Everything you can see and do from ozen's menu bar or tray icon.
 ---
 
 import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 import PanelDemo from '../../../components/PanelDemo.astro';
 import IconStates from '../../../components/IconStates.astro';
 
-ozen lives in the menu bar as an ear. **Click** it to open the panel. **Right-click** it for a quick menu with
-the same controls.
+On a Mac, ozen lives in the menu bar as an ear. **Click** it to open the panel. **Right-click** it for a quick
+menu with the same controls.
 
 <PanelDemo />
+
+## On Windows
+
+ozen has a tray icon with **Start**, **Pause**, **Stop**, **Open panel** and **Quit**. Quit also stops the recording.
+
+The tray icon shows what ozen is doing. Point at it to read the same in words.
+
+| Icon | What it means |
+|---|---|
+| Red disc | Recording |
+| Gray ring | Stopped |
+| Two orange bars | Paused |
+| Blue triangle | Processing or Stopping: writing down what it already heard |
+| Purple diamond | Needs attention. Open the panel to see the warning |
+
+The panel opens in your browser and only works on the computer ozen runs on. It has the transcript, speaker names, text
+fixes, **Review**, **Always / Meetings**, the speech model and warnings. What this page marks as Mac only isn't there
+yet.
 
 ## What the ear means
 
 <IconStates />
 
-When ozen isn't recording, the panel says **Not recording** and why.
+These are the menu bar icons on a Mac. When ozen isn't recording, the panel there says **Not recording** and why. On
+Windows it says **Stopped** or **Paused**.
 
 ## Buttons
 
@@ -26,11 +45,13 @@ When ozen isn't recording, the panel says **Not recording** and why.
 | **Pause** / **Resume** | Take a break. Resuming is instant. |
 | **Stop** | Stop listening. ozen finishes writing down what it already heard first. |
 | **Always / Meetings** | Choose when ozen records. See [When ozen records](/guides/recording/). |
-| **Places…** | Record differently at home, at work, anywhere. See [Places](/guides/recording/#places). |
+| **Places…** | Mac only. Record differently at home, at work, anywhere. See [Places](/guides/recording/#places). |
 | **Review** | Answer who said the lines ozen is unsure about. See [Review](/guides/speakers/#review). |
-| **Ask AI** | Ask an AI assistant about the meeting happening now. See [AI assistants](/guides/ai/). |
+| **Ask AI** | Mac only. Ask an AI assistant about the meeting happening now. See [AI assistants](/guides/ai/). |
 
 ## Three views
+
+The Timeline and Meetings views are Mac only for now. On Windows the panel shows the transcript.
 
 <Tabs>
 <TabItem label="Transcript">
