@@ -1,11 +1,11 @@
 ---
 title: Files and data
-description: Where ozen keeps everything on your Mac.
+description: Where ozen keeps everything on your computer.
 sidebar:
   order: 3
 ---
 
-Everything ozen keeps is in your ozen folder, `~/ozen`, on your Mac.
+Everything ozen keeps is in your ozen folder, `~/ozen` (`$HOME\ozen` on Windows), on your computer.
 
 | Path | What it holds | Shared? |
 |---|---|---|
@@ -16,7 +16,8 @@ Everything ozen keeps is in your ozen folder, `~/ozen`, on your Mac.
 | `learned.json` | Hint words and automatic corrections learned from fixes | No |
 | `fixes/` | Audio of fixed lines with the right text, for future fine-tuning | No |
 | `ignore.json` | Voiceprints of ignored voices | No |
-| `vocab.txt` | Terms the transcriber should spell right; edit freely | No (in the ozen repo) |
+| `vocab.json` | Terms the transcriber should spell right, edited through [MCP](/developers/mcp/) | No |
+| `vocab.txt` | The older word list, used until the first edit through MCP moves it to `vocab.json`; edit freely until then | No (in the ozen repo) |
 | `places.json` | Your places, including where you live and work | No |
 | `voices/` | Names, voiceprints and accuracy history. Its own local git repository; keep it one | No |
 | `context/` | Folders written for AI agents | No |

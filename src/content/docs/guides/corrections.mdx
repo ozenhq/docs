@@ -20,15 +20,23 @@ text and press <kbd>Return</kbd>; the original comes back.
 
 ## Teaching words ahead of time
 
-Names and terms ozen should spell right live in a plain list: **`vocab.txt`** in your ozen folder. Only the Whisper
-model uses this list. The Fast model, the default on Windows, doesn't. Open it with:
+Names and terms ozen should spell right live in a word list in your ozen folder. Only the Whisper model uses this
+list. The Fast model, the default on Windows, doesn't.
+
+To add words, ask an [AI app connected to ozen](/guides/ai/#other-ai-apps): *"Add Dana and PR to ozen's vocabulary."*
+ozen keeps the list in **`vocab.json`**.
+
+If your ozen folder has no `vocab.json` yet, you can also edit the older list, **`vocab.txt`**, yourself. On a Mac, open
+it with:
 
 ```sh
 open -e ~/ozen/vocab.txt
 ```
 
-Add words separated by commas or one per line, and save. ozen reads it continuously. The names of people you've
-tagged are included automatically.
+Add words separated by commas or one per line, and save. The first change that an AI app makes moves these words to
+`vocab.json`. From then on, ozen doesn't read `vocab.txt`.
+
+The names of people you've tagged aren't on the list. If ozen keeps writing a name wrong, add it.
 
 <Aside type="tip">
 English words said in the middle of Hebrew are the hardest for ozen. If you use a term often, add it to the list.
