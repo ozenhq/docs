@@ -1,6 +1,6 @@
 # ozen docs
 
-User guide for [ozen](https://github.com/ozenhq/ozen), the private meeting copilot for macOS.
+User guide for [ozen](https://github.com/ozenhq/ozen), the private meeting copilot for macOS and Windows.
 Live at <https://docs.ozenhq.com>. Built with [Starlight](https://starlight.astro.build).
 
 ```sh

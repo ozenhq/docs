@@ -16,7 +16,14 @@ agent read and edit what ozen keeps: meetings, transcript lines, people, places,
 claude mcp add -s user ozen -- ~/ozen/target/release/ozen mcp
 ```
 
-**Any other MCP client:** command `~/ozen/target/release/ozen`, argument `mcp`.
+On Windows, in PowerShell:
+
+```powershell
+claude mcp add -s user ozen -- "$HOME\ozen\target\release\ozen.exe" mcp
+```
+
+**Any other MCP client:** command `~/ozen/target/release/ozen`, argument `mcp`. On Windows, use the full path of
+`ozen.exe`, like `C:\Users\you\ozen\target\release\ozen.exe`.
 
 ## Concepts
 

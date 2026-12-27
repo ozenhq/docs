@@ -7,7 +7,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'ozen',
-			description: 'Your private meeting copilot for Mac. Transcribes calls in Hebrew and English, knows who is speaking, and never sends audio anywhere.',
+			description: 'Your private meeting copilot for Mac and Windows. Transcribes calls in Hebrew and English, knows who is speaking, and never sends audio anywhere.',
 			logo: { src: './src/assets/logo.svg' },
 			favicon: '/favicon.svg',
 			customCss: ['@fontsource-variable/rubik', './src/styles/theme.css'],
