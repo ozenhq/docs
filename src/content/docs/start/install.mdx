@@ -1,16 +1,18 @@
 ---
 title: Install ozen
-description: Download ozen for free and set it up on your Mac in about 10 minutes.
+description: Download ozen for free and set it up on your Mac or Windows PC in about 10 minutes.
 ---
 
 import { Aside, LinkCard } from '@astrojs/starlight/components';
 
-ozen is free. Download it from the download page, which also has the few Terminal commands that set it up.
+ozen is free. Download it from the download page, which also has the steps that set it up on a Mac or on Windows.
 You only do this once; plan on about 10 minutes, most of it waiting for downloads.
 
 <LinkCard title="Download ozen" description="Pick your computer, then follow the install steps there." href="https://ozenhq.com/download/" />
 
 ## Allow ozen to listen
+
+### Mac
 
 The first time you press **Start**, macOS asks for two permissions. Allow both, then press **Start** again.
 
@@ -23,6 +25,17 @@ If you missed the pop-up, open **System Settings › Privacy & Security**, find 
 
 Later, if you set up [places](/guides/recording/#places), macOS also asks for **Location Services**.
 
+### Windows
+
+Windows shows no pop-up for the audio of your calls. If ozen doesn't hear your microphone, open
+**Settings › Privacy & security › Microphone** and turn on **Let desktop apps access your microphone**.
+
+ozen starts recording as soon as it opens. To record only during calls, switch the panel to
+[Meetings](/guides/recording/#two-modes).
+
+The Windows version is new and has not been tried on real Windows audio hardware yet. Check that a test call shows up
+before you rely on it. The install steps are [on the download page](https://ozenhq.com/download/#windows-x64).
+
 <Aside title="The first meeting is slower">
 ozen downloads its speech models (about 7 GB) the first time it transcribes. Until that finishes, lines appear
 late and the panel may say it's catching up. After that, everything runs offline.
@@ -31,4 +44,7 @@ late and the panel may say it's catching up. After that, everything runs offline
 ## Updating
 
 When there's a new version, follow [Updating on the download page](https://ozenhq.com/download/#update).
-Updating never interrupts a recording in progress, and your permissions stay.
+
+- **Mac:** updating never interrupts a recording in progress, and your permissions stay.
+- **Windows:** first press **Quit** in the tray icon's menu. This stops the recording. ozen can take up to 2 minutes to
+  finish writing down the last words, so wait before you update.

@@ -10,10 +10,13 @@ import ModeDemo from '../../../components/ModeDemo.astro';
 
 Pick one with the **Always / Meetings** switch in the panel.
 
-- **Always** records from the moment you press **Start** until you pause or stop, including everything said near
-  your Mac.
-- **Meetings** starts by itself when Zoom, Chrome (Google Meet), Teams, Slack, FaceTime or Discord starts using your
-  microphone, and stops 20 seconds after the call ends. No calendar or plugin needed.
+- **Always** records until you pause or stop, including everything said near your computer. On a Mac it starts when you
+  press **Start**. On Windows it starts as soon as ozen opens.
+- **Meetings** starts by itself when a meeting app starts using your microphone, and stops 20 seconds after the call
+  ends. No calendar or plugin needed. The apps are Zoom, Chrome (Google Meet), Teams, Slack and Discord, plus FaceTime
+  on a Mac and Edge on Windows.
+
+This demo shows a day on a Mac:
 
 <ModeDemo />
 
@@ -24,12 +27,16 @@ Pressing Pause or Start yourself always wins, until the next meeting starts or e
 | | What it is | Written down? |
 |---|---|---|
 | **Call** | Sound from your meeting apps | Yes, marked `(call)` |
-| **Room** | Your microphone: you and anyone near your Mac | Yes, marked `(room)` |
+| **Room** | Your microphone: you and anyone near your computer | Yes, marked `(room)` |
 | **Computer** | Every other app, like a video or music | No. ozen only uses it to avoid mistaking your speakers for a person in the room |
+
+On Windows older than 10 version 2004, ozen can't tell the call from other computer sound. While one of the apps above
+is open, even without a call, everything that plays on your default speakers is written down as the call.
 
 ## Places
 
-Places let ozen behave differently depending on where you are. Open **Places…** from the panel.
+Places are Mac only for now. They let ozen behave differently depending on where you are. Open **Places…** from the
+panel.
 
 Each place has a name, a spot on the map, a size, and one of three settings:
 

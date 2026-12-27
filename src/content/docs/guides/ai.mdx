@@ -8,6 +8,9 @@ import { Steps, Aside } from '@astrojs/starlight/components';
 ozen can hand your meetings to an AI assistant, **Claude Code** or **Hermes**, which reads the transcript and
 answers your questions. You need one of them installed first.
 
+The buttons on this page are Mac only for now, and so is letting the assistant see your screen. On Windows, connect an
+AI app through [MCP](#other-ai-apps).
+
 ## Ask about the meeting happening now
 
 Press **Ask AI** in the panel. A Terminal window opens with the assistant, already holding the meeting so far.
@@ -43,3 +46,12 @@ See [Privacy](/help/privacy/).
 
 Any AI app that supports MCP (a common way for AI apps to use tools) can read and edit ozen's meetings, people and
 settings. Setup is in [MCP server](/developers/mcp/).
+
+On Windows, add ozen to Claude Code with this command in PowerShell:
+
+```powershell
+claude mcp add -s user ozen -- "$HOME\ozen\target\release\ozen.exe" mcp
+```
+
+In any other AI app, use the full path of `ozen.exe`, like `C:\Users\you\ozen\target\release\ozen.exe`, with the
+argument `mcp`.
