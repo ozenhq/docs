@@ -34,21 +34,22 @@ ozen starts recording as soon as it opens. To record only during calls, switch t
 [Meetings](/guides/recording/#two-modes).
 
 On Windows, use the Fast model: in the panel, under **Model**, choose **Fast** and press **Use this model**. Whisper
-runs on the processor there, which is too slow for live speech.
+runs on the processor there, which is too slow for live speech. Fast writes no punctuation or capital letters.
 
 The Windows version is new and has not been tried on real Windows audio hardware yet. Check that a test call shows up
 before you rely on it. The install steps are [on the download page](https://ozenhq.com/download/#windows-x64).
 
 <Aside title="The first meeting is slower">
-ozen downloads its speech models (about 7 GB) the first time it transcribes. Until that finishes, lines appear
+ozen downloads its speech models (up to about 7 GB) the first time it transcribes. Until that finishes, lines appear
 late and the panel may say it's catching up. After that, everything runs offline.
 </Aside>
 
 ## Updating
 
-When there's a new version, follow [Updating on the download page](https://ozenhq.com/download/#update).
+When there's a new version, install it over the old one. Your recordings, voices and settings stay.
 
-- **Mac:** updating never interrupts a recording in progress, and your permissions stay.
-- **Windows:** first press **Quit** in the tray icon's menu. This stops the recording. ozen can take up to 2 minutes to
-  finish writing down the last words. If you update too early, the update command says that ozen is still running and
-  changes nothing. Wait, then run it again.
+- **Mac:** follow [Updating on the download page](https://ozenhq.com/download/#update). It never interrupts a recording in progress, and your permissions stay.
+- **Windows:** right-click the tray icon and press **Stop**. Wait until the menu says **Stopped**, which can take up to 2
+  minutes while ozen writes down the last words. Then press **Quit** and run the
+  [install command](https://ozenhq.com/download/#windows-x64) again. If ozen is still running, the command says so and
+  changes nothing.
