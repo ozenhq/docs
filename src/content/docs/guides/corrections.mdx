@@ -13,14 +13,15 @@ text and press <kbd>Return</kbd>; the original comes back.
 ## ozen learns from your fixes
 
 - **New words.** Names, product terms and jargon you type in a fix are remembered, and ozen listens for them in
-  every new line.
+  every new line. This works with the Whisper model only.
 - **Repeated mistakes.** Fix the same thing the same way twice, like "פי אר" to "PR", and ozen fixes it by itself
   from then on.
 - **Undo a bad habit.** If ozen starts "fixing" something that was right, correct it back. It notices and stops.
 
 ## Teaching words ahead of time
 
-Names and terms ozen should spell right live in a plain list: **`vocab.txt`** in your ozen folder. Open it with:
+Names and terms ozen should spell right live in a plain list: **`vocab.txt`** in your ozen folder. Only the Whisper
+model uses this list. The Fast model, the default on Windows, doesn't. Open it with:
 
 ```sh
 open -e ~/ozen/vocab.txt
@@ -35,5 +36,6 @@ English words said in the middle of Hebrew are the hardest for ozen. If you use 
 
 ## Hebrew and English
 
-ozen decides for every sentence whether it's Hebrew or English, and uses a speech model trained for that language.
-Mixed sentences work, with the English-in-Hebrew caveat above.
+With the Whisper model, ozen decides for every sentence whether it's Hebrew or English, and uses a speech model trained
+for that language. The Fast model, the default on Windows, hears both languages in one pass. Mixed sentences work, with
+the English-in-Hebrew caveat above.
